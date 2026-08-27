@@ -1,0 +1,2005 @@
+{
+  "experiment": "assurance_regression_risk_model",
+  "dataset_path": "results\\assurance_dataset.json",
+  "train_fraction": 0.7,
+  "split_seed": 42,
+  "probability_threshold": 0.5,
+  "candidate_split": {
+    "training_candidates": [
+      "candidate_002",
+      "candidate_003",
+      "candidate_005",
+      "candidate_006",
+      "candidate_007",
+      "candidate_008",
+      "candidate_011",
+      "candidate_013",
+      "candidate_021",
+      "candidate_023",
+      "candidate_024",
+      "candidate_025",
+      "candidate_027",
+      "candidate_028",
+      "candidate_031",
+      "candidate_033",
+      "candidate_036",
+      "candidate_039",
+      "candidate_040",
+      "candidate_042",
+      "candidate_044",
+      "candidate_045",
+      "candidate_046",
+      "candidate_047",
+      "candidate_048",
+      "candidate_050",
+      "candidate_054",
+      "candidate_056",
+      "candidate_057",
+      "candidate_060",
+      "candidate_064",
+      "candidate_065",
+      "candidate_066",
+      "candidate_070",
+      "candidate_072",
+      "candidate_076",
+      "candidate_077",
+      "candidate_078",
+      "candidate_082",
+      "candidate_084",
+      "candidate_086",
+      "candidate_087",
+      "candidate_088",
+      "candidate_092",
+      "candidate_095",
+      "candidate_096",
+      "candidate_097",
+      "candidate_105",
+      "candidate_106",
+      "candidate_108",
+      "candidate_111",
+      "candidate_113",
+      "candidate_114",
+      "candidate_117",
+      "candidate_118",
+      "candidate_119",
+      "candidate_120"
+    ],
+    "test_candidates": [
+      "candidate_009",
+      "candidate_012",
+      "candidate_015",
+      "candidate_016",
+      "candidate_017",
+      "candidate_018",
+      "candidate_019",
+      "candidate_026",
+      "candidate_030",
+      "candidate_051",
+      "candidate_053",
+      "candidate_055",
+      "candidate_058",
+      "candidate_071",
+      "candidate_073",
+      "candidate_079",
+      "candidate_081",
+      "candidate_098",
+      "candidate_100",
+      "candidate_101",
+      "candidate_102",
+      "candidate_107",
+      "candidate_109",
+      "candidate_115",
+      "candidate_116"
+    ],
+    "candidate_overlap": []
+  },
+  "full_model": {
+    "feature_names": [
+      "battery_reserve",
+      "battery_reserve_shift",
+      "competency_routing_dependence",
+      "competency_energy_dependence",
+      "competency_locked_access_dependence",
+      "competency_object_dependence",
+      "competency_planning_dependence",
+      "competency_complexity",
+      "route_policy_interaction",
+      "energy_policy_interaction",
+      "unlock_strategy_interaction",
+      "scanner_strategy_interaction",
+      "shared_mechanism_exposure",
+      "adaptation_scope",
+      "interaction_score"
+    ],
+    "train_metrics": {
+      "accuracy": 0.7807017543859649,
+      "precision": 0.49056603773584906,
+      "recall": 0.5306122448979592,
+      "f1": 0.5098039215686274,
+      "roc_auc": 0.7301333941397787,
+      "pr_auc": 0.633637601610811,
+      "confusion_matrix": {
+        "tn": 152,
+        "fp": 27,
+        "fn": 23,
+        "tp": 26
+      }
+    },
+    "test_metrics": {
+      "accuracy": 0.81,
+      "precision": 0.47619047619047616,
+      "recall": 0.5555555555555556,
+      "f1": 0.5128205128205128,
+      "roc_auc": 0.8434959349593496,
+      "pr_auc": 0.7061572706901326,
+      "confusion_matrix": {
+        "tn": 71,
+        "fp": 11,
+        "fn": 8,
+        "tp": 10
+      }
+    },
+    "coefficients": [
+      {
+        "feature": "competency_energy_dependence",
+        "coefficient": 0.3508696839049309,
+        "absolute_coefficient": 0.3508696839049309
+      },
+      {
+        "feature": "competency_object_dependence",
+        "coefficient": -0.2750220311839897,
+        "absolute_coefficient": 0.2750220311839897
+      },
+      {
+        "feature": "adaptation_scope",
+        "coefficient": 0.2571235573460779,
+        "absolute_coefficient": 0.2571235573460779
+      },
+      {
+        "feature": "route_policy_interaction",
+        "coefficient": 0.2571235573460756,
+        "absolute_coefficient": 0.2571235573460756
+      },
+      {
+        "feature": "interaction_score",
+        "coefficient": 0.2518200598240623,
+        "absolute_coefficient": 0.2518200598240623
+      },
+      {
+        "feature": "competency_planning_dependence",
+        "coefficient": -0.11404028705679498,
+        "absolute_coefficient": 0.11404028705679498
+      },
+      {
+        "feature": "competency_complexity",
+        "coefficient": -0.06068883721711577,
+        "absolute_coefficient": 0.06068883721711577
+      },
+      {
+        "feature": "competency_locked_access_dependence",
+        "coefficient": -0.057058283008607234,
+        "absolute_coefficient": 0.057058283008607234
+      },
+      {
+        "feature": "shared_mechanism_exposure",
+        "coefficient": -0.028257744439647074,
+        "absolute_coefficient": 0.028257744439647074
+      },
+      {
+        "feature": "energy_policy_interaction",
+        "coefficient": 0.020539097549098675,
+        "absolute_coefficient": 0.020539097549098675
+      },
+      {
+        "feature": "battery_reserve_shift",
+        "coefficient": 0.0053699866837940095,
+        "absolute_coefficient": 0.0053699866837940095
+      },
+      {
+        "feature": "battery_reserve",
+        "coefficient": 0.005369986683793855,
+        "absolute_coefficient": 0.005369986683793855
+      },
+      {
+        "feature": "competency_routing_dependence",
+        "coefficient": 0.0,
+        "absolute_coefficient": 0.0
+      },
+      {
+        "feature": "unlock_strategy_interaction",
+        "coefficient": 0.0,
+        "absolute_coefficient": 0.0
+      },
+      {
+        "feature": "scanner_strategy_interaction",
+        "coefficient": 0.0,
+        "absolute_coefficient": 0.0
+      }
+    ],
+    "test_predictions": [
+      {
+        "candidate": "candidate_009",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.4787579204069927,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_009",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.27848981272257106,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_009",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.47846679761832933,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_009",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20469949250458747,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_012",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8645826191796961,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_012",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.7284830175951535,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_012",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.18000000000000005,
+        "predicted_probability": 0.8774311980600836,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_012",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.6414648341749729,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_015",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4802352102835333,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_015",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2796807180759483,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_015",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.48950010489754836,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_015",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20566479509327468,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_016",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4738210137082414,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_016",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2745303706171211,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_016",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.44178618027713595,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_016",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20149618071901146,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_017",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4816180030881701,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_017",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.28079800986796005,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_017",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.49983479120461305,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_017",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2065711976477909,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_018",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8644187063171775,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_018",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.7282061540270243,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_018",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.18000000000000005,
+        "predicted_probability": 0.8763035142042908,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_018",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.6411429489091715,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_019",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8612151817633963,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_019",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.7228162117998859,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_019",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8526903682022354,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_019",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.6348921140819629,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_026",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.48080694885593506,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_026",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2801423796789542,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_026",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.49377283386352183,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_026",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20603922766909435,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_030",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.47949893000880495,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_030",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.27908681847609956,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_030",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.4839994955097938,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_030",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2051832970987923,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_051",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.48048398314812735,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_051",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.27988154250235336,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_051",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.491359134672405,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_051",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2058276589749481,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_053",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.48388970220480115,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_053",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2826389403790961,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_053",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.5168046758359688,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_053",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20806627676873155,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_055",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.47643205827952395,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_055",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2766205496399614,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_055",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.46113679405529445,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_055",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20318604051575406,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_058",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.7610997239416704,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_058",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.5724300535371766,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_058",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.18000000000000005,
+        "predicted_probability": 0.7293164900315685,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_058",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.47167053569895084,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_071",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4792434485415781,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_071",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.27888090567949114,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_071",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.48209152586068843,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_071",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20501640445741137,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_073",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.47728569160119894,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_073",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.27730579327101224,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_073",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4674893873161891,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_073",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20374060803516122,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_079",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.3187622758069426,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_079",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.16432257830093389,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_079",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.28726700416119066,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_079",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.11592246033194281,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_081",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8627965803467272,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_081",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.7254719141570625,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_081",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8647237017407218,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_081",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.637968290765085,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_098",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.47593838485877976,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_098",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2762246869024254,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_098",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4574681158659119,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_098",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20286579597891075,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_100",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.47521530591785055,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_100",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2756454349418668,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_100",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.45210243046789683,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_100",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2023973610913949,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_101",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4806029792836888,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_101",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2799776317373267,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_101",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.49224843098800025,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_101",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20590559358376995,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_102",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4794303487652911,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_102",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.27903153511216405,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_102",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4834872814298092,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_102",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20513848736739237,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_107",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4824685844428054,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_107",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2814865121411842,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_107",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.506191424965603,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_107",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20713011567534126,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_109",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.4736799774117042,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_109",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.2744177173603258,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_109",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.44074514081011507,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_109",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2014051768210056,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_115",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.47658511731816056,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_115",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.2767433469390315,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_115",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.18000000000000005,
+        "predicted_probability": 0.4622750394191416,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_115",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20328539982888372,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_116",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4759346663094004,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_116",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.27622170629051696,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_116",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4574404975615034,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_116",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2028633850801411,
+        "predicted_label": 0
+      }
+    ]
+  },
+  "route_ablation_model": {
+    "feature_names": [
+      "battery_reserve",
+      "battery_reserve_shift",
+      "competency_routing_dependence",
+      "competency_energy_dependence",
+      "competency_locked_access_dependence",
+      "competency_object_dependence",
+      "competency_planning_dependence",
+      "competency_complexity",
+      "energy_policy_interaction",
+      "unlock_strategy_interaction",
+      "scanner_strategy_interaction",
+      "shared_mechanism_exposure",
+      "adaptation_scope"
+    ],
+    "train_metrics": {
+      "accuracy": 0.7807017543859649,
+      "precision": 0.49056603773584906,
+      "recall": 0.5306122448979592,
+      "f1": 0.5098039215686274,
+      "roc_auc": 0.730703454566184,
+      "pr_auc": 0.6340852690865396,
+      "confusion_matrix": {
+        "tn": 152,
+        "fp": 27,
+        "fn": 23,
+        "tp": 26
+      }
+    },
+    "test_metrics": {
+      "accuracy": 0.8,
+      "precision": 0.4444444444444444,
+      "recall": 0.4444444444444444,
+      "f1": 0.4444444444444444,
+      "roc_auc": 0.8021680216802168,
+      "pr_auc": 0.6207084040589933,
+      "confusion_matrix": {
+        "tn": 72,
+        "fp": 10,
+        "fn": 10,
+        "tp": 8
+      }
+    },
+    "coefficients": [
+      {
+        "feature": "adaptation_scope",
+        "coefficient": 0.7480564818016978,
+        "absolute_coefficient": 0.7480564818016978
+      },
+      {
+        "feature": "competency_energy_dependence",
+        "coefficient": 0.36003756327872305,
+        "absolute_coefficient": 0.36003756327872305
+      },
+      {
+        "feature": "competency_object_dependence",
+        "coefficient": -0.2735756647390161,
+        "absolute_coefficient": 0.2735756647390161
+      },
+      {
+        "feature": "competency_planning_dependence",
+        "coefficient": -0.10984093529957353,
+        "absolute_coefficient": 0.10984093529957353
+      },
+      {
+        "feature": "energy_policy_interaction",
+        "coefficient": 0.07417071581779638,
+        "absolute_coefficient": 0.07417071581779638
+      },
+      {
+        "feature": "competency_complexity",
+        "coefficient": -0.055875461529337304,
+        "absolute_coefficient": 0.055875461529337304
+      },
+      {
+        "feature": "competency_locked_access_dependence",
+        "coefficient": -0.055111559754586814,
+        "absolute_coefficient": 0.055111559754586814
+      },
+      {
+        "feature": "shared_mechanism_exposure",
+        "coefficient": -0.022358464698932483,
+        "absolute_coefficient": 0.022358464698932483
+      },
+      {
+        "feature": "battery_reserve",
+        "coefficient": 0.005412542521601072,
+        "absolute_coefficient": 0.005412542521601072
+      },
+      {
+        "feature": "battery_reserve_shift",
+        "coefficient": 0.005412542521600171,
+        "absolute_coefficient": 0.005412542521600171
+      },
+      {
+        "feature": "competency_routing_dependence",
+        "coefficient": 0.0,
+        "absolute_coefficient": 0.0
+      },
+      {
+        "feature": "unlock_strategy_interaction",
+        "coefficient": 0.0,
+        "absolute_coefficient": 0.0
+      },
+      {
+        "feature": "scanner_strategy_interaction",
+        "coefficient": 0.0,
+        "absolute_coefficient": 0.0
+      }
+    ],
+    "test_predictions": [
+      {
+        "candidate": "candidate_009",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.48016627679090584,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_009",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.27929903952977314,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_009",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.4798201209203553,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_009",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20581887978036048,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_012",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8622606524589136,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_012",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.7242475629537258,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_012",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.18000000000000005,
+        "predicted_probability": 0.8743171733942691,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_012",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.6372055916256489,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_015",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.48165560790305983,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_015",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2805015268934427,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_015",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4901446479917459,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_015",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20679578274397822,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_016",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.47518897216852835,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_016",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2753011885187022,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_016",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4454714101086562,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_016",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20257717481247758,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_017",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4830496513491257,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_017",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.28162969665653553,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_017",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.49981435186979073,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_017",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20771309039007932,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_018",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8620930589633115,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_018",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.7239658009674751,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_018",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.18000000000000005,
+        "predicted_probability": 0.8732394079501347,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_018",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.6368794825898066,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_019",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8588175518775234,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_019",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.7184808895336009,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_019",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8508000780777091,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_019",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.6305472056510347,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_026",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.48223200064675414,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_026",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.28096768186340754,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_026",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4941425146271859,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_026",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20717471872645998,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_030",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.48091332906837764,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_030",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.27990184973927135,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_030",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.48499762210588626,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_030",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20630849668367085,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_051",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4819064062893619,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_051",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2807043057102838,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_051",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4918841045991672,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_051",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20696060518206183,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_053",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4853397897547483,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_053",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2834885748430364,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_053",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.5156928068584208,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_053",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20922618300741783,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_055",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4778214122533616,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_055",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2774116242914989,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_055",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.46359802327400096,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_055",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20428726848316747,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_058",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.47369377661954043,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_058",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.27410644643193316,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_058",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.18000000000000005,
+        "predicted_probability": 0.43523268642426277,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_058",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20161023685996615,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_071",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.48065576486887496,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_071",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2796939345545322,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_071",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4832122021533176,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_071",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20613959863892198,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_073",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.47868202605207916,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_073",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2781035183149474,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_073",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4695454983635152,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_073",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20484848596469898,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_079",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.11941220364426418,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_079",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.053830935951739316,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_079",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.10562101019943841,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_079",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.036652001548918095,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_081",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8604344951222986,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_081",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.7211832905290351,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_081",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.8622059910081918,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_081",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.6336633228325097,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_098",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4773236986139224,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_098",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2770119217434384,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_098",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4601626543778884,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_098",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2039631859834606,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_100",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.47659469771850016,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_100",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.27642705392253464,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_100",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.45513722442950616,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_100",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20348914003903454,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_101",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.482026371071755,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_101",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.28080133020085574,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_101",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4927161912458712,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_101",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2070394771493959,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_102",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4808441888031667,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_102",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2798460287362749,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_102",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4845183132824631,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_102",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20626314847192453,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_107",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4839071432509487,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_107",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2823249078042122,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_107",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.5057619076173177,
+        "predicted_label": 1
+      },
+      {
+        "candidate": "candidate_107",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20827873881392414,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_109",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.47504677832824976,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_109",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.27518744474868223,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_109",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.4444957021027723,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_109",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20248508254840222,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_115",
+        "competency": "navigation",
+        "true_label": 1,
+        "performance_drop": 0.14,
+        "predicted_probability": 0.4779757234409375,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_115",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.040000000000000036,
+        "predicted_probability": 0.27753561301961255,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_115",
+        "competency": "resource_management",
+        "true_label": 1,
+        "performance_drop": 0.18000000000000005,
+        "predicted_probability": 0.4646637807832298,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_115",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20438781888976193,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_116",
+        "competency": "navigation",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4773199496229365,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_116",
+        "competency": "retrieval",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.2770089122258989,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_116",
+        "competency": "resource_management",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.4601367904905742,
+        "predicted_label": 0
+      },
+      {
+        "candidate": "candidate_116",
+        "competency": "planning",
+        "true_label": 0,
+        "performance_drop": 0.0,
+        "predicted_probability": 0.20396074619739907,
+        "predicted_label": 0
+      }
+    ]
+  },
+  "interaction_score_baseline": {
+    "selected_threshold": 0.18382446006101547,
+    "train_metrics": {
+      "accuracy": 0.8070175438596491,
+      "precision": 0.5531914893617021,
+      "recall": 0.5306122448979592,
+      "f1": 0.5416666666666666,
+      "roc_auc": 0.6829323908334284,
+      "pr_auc": 0.5176215329179864,
+      "confusion_matrix": {
+        "tn": 158,
+        "fp": 21,
+        "fn": 23,
+        "tp": 26
+      }
+    },
+    "test_metrics": {
+      "accuracy": 0.82,
+      "precision": 0.5,
+      "recall": 0.5555555555555556,
+      "f1": 0.5263157894736842,
+      "roc_auc": 0.7073170731707318,
+      "pr_auc": 0.5140482038869136,
+      "confusion_matrix": {
+        "tn": 72,
+        "fp": 10,
+        "fn": 8,
+        "tp": 10
+      }
+    }
+  },
+  "per_competency_test_metrics": {
+    "navigation": {
+      "rows": 25,
+      "regressions": 9,
+      "precision": 1.0,
+      "recall": 0.5555555555555556,
+      "f1": 0.7142857142857143,
+      "roc_auc": 0.7152777777777778,
+      "pr_auc": 0.7464981006647673
+    },
+    "retrieval": {
+      "rows": 25,
+      "regressions": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": null,
+      "pr_auc": null
+    },
+    "resource_management": {
+      "rows": 25,
+      "regressions": 9,
+      "precision": 0.7142857142857143,
+      "recall": 0.5555555555555556,
+      "f1": 0.625,
+      "roc_auc": 0.7152777777777778,
+      "pr_auc": 0.7464981006647673
+    },
+    "planning": {
+      "rows": 25,
+      "regressions": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": null,
+      "pr_auc": null
+    }
+  }
+}

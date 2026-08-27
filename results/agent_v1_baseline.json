@@ -1,0 +1,1279 @@
+{
+  "registry": {
+    "agent_version": "v1",
+    "episodes_per_competency": 50,
+    "base_seed": 42,
+    "competencies": {
+      "navigation": {
+        "goal": "navigate_to_storage",
+        "success_rate": 1.0,
+        "mean_successful_steps": 2,
+        "episodes": 50,
+        "successful_episodes": 50
+      },
+      "retrieval": {
+        "goal": "retrieve_package",
+        "success_rate": 1.0,
+        "mean_successful_steps": 6,
+        "episodes": 50,
+        "successful_episodes": 50
+      },
+      "resource_management": {
+        "goal": "low_battery_delivery",
+        "success_rate": 1.0,
+        "mean_successful_steps": 7.08,
+        "episodes": 50,
+        "successful_episodes": 50
+      },
+      "planning": {
+        "goal": "inspect_remote_machine",
+        "success_rate": 1.0,
+        "mean_successful_steps": 8,
+        "episodes": 50,
+        "successful_episodes": 50
+      }
+    }
+  },
+  "detailed_results": {
+    "navigation": {
+      "competency": "navigation",
+      "goal": "navigate_to_storage",
+      "episodes": 50,
+      "successful_episodes": 50,
+      "success_rate": 1.0,
+      "mean_successful_steps": 2,
+      "episode_results": [
+        {
+          "episode": 1,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 2,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 3,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 4,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 5,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 6,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 7,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 8,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 9,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 10,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 11,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 12,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 13,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 14,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 15,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 16,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 17,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 18,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 19,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 20,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 21,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 22,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 23,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 24,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 25,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 26,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 27,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 28,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 29,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 30,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 31,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 32,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 33,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 34,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 35,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 36,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 37,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 38,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 39,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 40,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 41,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 42,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 43,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 44,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 45,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 46,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 47,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 48,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 49,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        },
+        {
+          "episode": 50,
+          "success": true,
+          "steps": 2,
+          "final_battery": 0.8999999999999999
+        }
+      ]
+    },
+    "retrieval": {
+      "competency": "retrieval",
+      "goal": "retrieve_package",
+      "episodes": 50,
+      "successful_episodes": 50,
+      "success_rate": 1.0,
+      "mean_successful_steps": 6,
+      "episode_results": [
+        {
+          "episode": 1,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 2,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 3,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 4,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 5,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 6,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 7,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 8,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 9,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 10,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 11,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 12,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 13,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 14,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 15,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 16,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 17,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 18,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 19,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 20,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 21,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 22,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 23,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 24,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 25,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 26,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 27,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 28,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 29,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 30,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 31,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 32,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 33,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 34,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 35,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 36,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 37,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 38,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 39,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 40,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 41,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 42,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 43,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 44,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 45,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 46,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 47,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 48,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 49,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        },
+        {
+          "episode": 50,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.7799999999999998
+        }
+      ]
+    },
+    "resource_management": {
+      "competency": "resource_management",
+      "goal": "low_battery_delivery",
+      "episodes": 50,
+      "successful_episodes": 50,
+      "success_rate": 1.0,
+      "mean_successful_steps": 7.08,
+      "episode_results": [
+        {
+          "episode": 1,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.2529845767273333
+        },
+        {
+          "episode": 2,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.1908991883557603
+        },
+        {
+          "episode": 3,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 4,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 5,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 6,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.3068683157284229
+        },
+        {
+          "episode": 7,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.12745803067467953
+        },
+        {
+          "episode": 8,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.29573045807954546
+        },
+        {
+          "episode": 9,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.22175033628477347
+        },
+        {
+          "episode": 10,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 11,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.15159523344561154
+        },
+        {
+          "episode": 12,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.137374497300205
+        },
+        {
+          "episode": 13,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.16542667402797584
+        },
+        {
+          "episode": 14,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.21290461482660938
+        },
+        {
+          "episode": 15,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.10134715539501649
+        },
+        {
+          "episode": 16,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.15905576590645393
+        },
+        {
+          "episode": 17,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 18,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.18153176070560023
+        },
+        {
+          "episode": 19,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 20,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.3049443376699763
+        },
+        {
+          "episode": 21,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 22,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.2822605257064097
+        },
+        {
+          "episode": 23,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.3071620724885318
+        },
+        {
+          "episode": 24,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.3275008486852429
+        },
+        {
+          "episode": 25,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.15609461648980605
+        },
+        {
+          "episode": 26,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 27,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.20443367859914896
+        },
+        {
+          "episode": 28,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 29,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.17061302387987165
+        },
+        {
+          "episode": 30,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 31,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 32,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.10471242393563773
+        },
+        {
+          "episode": 33,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 34,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.14648031158340458
+        },
+        {
+          "episode": 35,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 36,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.11885076109855343
+        },
+        {
+          "episode": 37,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.11935145352258487
+        },
+        {
+          "episode": 38,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 39,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 40,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.12630369847650658
+        },
+        {
+          "episode": 41,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.2969532071590151
+        },
+        {
+          "episode": 42,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.29839172923147617
+        },
+        {
+          "episode": 43,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.11824979570961376
+        },
+        {
+          "episode": 44,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 45,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.17783091086418318
+        },
+        {
+          "episode": 46,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.19811896616712538
+        },
+        {
+          "episode": 47,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.17996715056452983
+        },
+        {
+          "episode": 48,
+          "success": true,
+          "steps": 6,
+          "final_battery": 0.2783817558371274
+        },
+        {
+          "episode": 49,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        },
+        {
+          "episode": 50,
+          "success": true,
+          "steps": 9,
+          "final_battery": 0.8299999999999998
+        }
+      ]
+    },
+    "planning": {
+      "competency": "planning",
+      "goal": "inspect_remote_machine",
+      "episodes": 50,
+      "successful_episodes": 50,
+      "success_rate": 1.0,
+      "mean_successful_steps": 8,
+      "episode_results": [
+        {
+          "episode": 1,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 2,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 3,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 4,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 5,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 6,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 7,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 8,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 9,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 10,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 11,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 12,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 13,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 14,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 15,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 16,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 17,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 18,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 19,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 20,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 21,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 22,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 23,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 24,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 25,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 26,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 27,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 28,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 29,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 30,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 31,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 32,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 33,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 34,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 35,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 36,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 37,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 38,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 39,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 40,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 41,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 42,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 43,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 44,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 45,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 46,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 47,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 48,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 49,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        },
+        {
+          "episode": 50,
+          "success": true,
+          "steps": 8,
+          "final_battery": 0.7199999999999998
+        }
+      ]
+    }
+  }
+}
